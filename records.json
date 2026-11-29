@@ -79,7 +79,8 @@
       "rate": 920,
       "stopped": 350,
       "requested_start": "2026-11-29T22:15:00+08:00",
-      "approved_at": "2026-11-28T14:00:00+08:00"
+      "approved_at": "2026-11-28T14:00:00+08:00",
+      "continues_after_interruption": false
     },
     {
       "id": "CN2",
@@ -101,7 +102,9 @@
       "approved_at": "2026-11-28T14:00:00+08:00",
       "alternative_quantity": {
         "A": 15
-      }
+      },
+      "continues_after_interruption": true,
+      "shortened_by_consent": true
     },
     {
       "id": "CN3",
@@ -123,7 +126,9 @@
       "approved_at": null,
       "alternative_quantity": {
         "C": 10
-      }
+      },
+      "continues_after_interruption": true,
+      "shortened_by_consent": false
     }
   ],
   "events": [
