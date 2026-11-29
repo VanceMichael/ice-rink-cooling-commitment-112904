@@ -15,3 +15,5 @@
 `requested_start` 是营业约定的开始时间，`approved_at` 为空表示尚未承诺。改场的分支耗量另见 `alternative_quantity`。场务指令的 `authorized_units` 是这一次修复已要求保留的冷量，未另给时适用冰面登记的 `maintenance_min`。`change_offer` 只提出窗口，`accept_shortened` 引用运营方实际接受的提议。`statements` 是会计已登记原账，订正回传带 `received` 时间。
 
 合同的 `continues_after_interruption` 标明中断后能否继续接待，`shortened_by_consent` 表示运营方可以接受少于约定时长的改场。旧账保存会计当时记录的金额。
+
+冷源班组可先报计划供量。新报量的 `reported` 是收到该报文的时间，`replaces` 指向同一供量窗口的旧报量。场务的 `stopped` 只描述本条记录所列冰面的实际停场。
