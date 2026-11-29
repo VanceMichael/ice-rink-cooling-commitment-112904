@@ -11,3 +11,5 @@
 - `meters` 包含 `id`, `capacity`, `meter`, `quantity`, `purpose`, `verified`, `replaces`。
 
 使用 Node.js 22.23.4。`npm run records` 查看资料类别和数量，`npm run records -- rinks` 查看一组原始内容，`npm test` 检查记录编号及引用。
+
+`requested_start` 是营业约定的开始时间，`approved_at` 为空表示尚未承诺。改场的分支耗量另见 `alternative_quantity`。场务指令的 `authorized_units` 是这一次修复已要求保留的冷量，未另给时适用冰面登记的 `maintenance_min`。`change_offer` 只提出窗口，`accept_shortened` 引用运营方实际接受的提议。`statements` 是会计已登记原账，订正回传带 `received` 时间。
